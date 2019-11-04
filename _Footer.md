@@ -1,0 +1,1 @@
+In this repo you can see implementations of popular games like: hungman or blackjack.
